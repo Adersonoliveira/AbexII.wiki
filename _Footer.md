@@ -1,1 +1,0 @@
-[https://github.com/radamesp7/UnoEngenharia-I-2023.wiki.git](https://github.com/radamesp7/UnoEngenharia-I-2023.wiki.git)
