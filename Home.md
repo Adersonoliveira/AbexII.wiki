@@ -1,5 +1,5 @@
 
-# UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ ![](https://github.com/Adersonoliveira/AbexII/blob/main/BRASAO_UNO_AZUL.png) 
+# UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ![](https://github.com/Adersonoliveira/AbexII/blob/main/LOGO_UNO_CHAPECO_HORIZONTAL_AZUL.png)
                                                                                                                                
 
 # ESCOLA POLITÉCNICA
