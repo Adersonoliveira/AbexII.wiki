@@ -1,5 +1,6 @@
 
-# UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ                                                                                                                                    
+# UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ ![](https://github.com/Adersonoliveira/AbexII/blob/main/BRASAO_UNO_AZUL.png) 
+                                                                                                                               
 
 # ESCOLA POLITÉCNICA
 # Título: "SISTEMA DE TREINAMENTO E NUTRIÇÃO - SMSF - Sistema de treinamento e nutrição alimentar - STNA"
