@@ -49,3 +49,50 @@ Desenvolvedor/es: Desenvolvedor Full Stack, Desenvolvedor Mobile, Desenvolvedor 
 
 3. Operação para Servidores Web:
 > Hardware: Servidores em nuvem. Sistema Operacional: Linux Ubuntu Server. Servidor Web: Nginx, Apache. Banco de Dados: MySQL. Linguagens de Programação: Python, JavaScript, Ruby. Frameworks e Bibliotecas: Django (Python), Node.js (JavaScript), Ruby on Rails (Ruby). A plataforma de operação deve ser suficiente para atender a uma variedade de dispositivos, garantindo a acessibilidade e a usabilidade do sistema para o maior número possível de usuários.                           
+
+# 2.  Requisitos específicos
+
+## 2.1 Interfaces externas
+
+### 2.1.1 Visão geral (Tipos de interface, relatórios, gráficos, dashboards)
+`- Descreve-se aqui, de forma detalhada, todas as entradas e saídas do produto`
+
+### 2.1.2 Requisitos para interfaces gráficas de usuário (mokups/wireframes)
+`- Sugere-se, no caso de interfaces gráficas, a inclusão dos seguintes elementos:
+●	Um esboço do layout gráfico sugerido para a interface;
+●	Uma descrição dos relacionamentos com outras interfaces;
+●	Um diagrama de estados/atividades, caso necessário para melhor entender-se o comportamento requerido da interface;
+●	Uma lista dos campos de dados da interface;
+●	Uma lista dos comandos da interface;
+●	BPM;`
+
+## 2.2 Requisitos funcionais
+
+### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+`- Incluir todos os casos de uso que se pretende implementar em uma liberação. Pode-se incluir ainda: um certo caso de uso e seus relacionamentos, todos os casos de uso para um certo ator.`
+
+
+
+***
+### Diagrama de Casos de Uso 
+
+Rotina na Academia "FitWell"
+
+Na Academia "FitWell", a busca por uma abordagem holística à saúde é central para cada membro. A rotina diária é cuidadosamente projetada para oferecer não apenas treino físico, mas também suporte nutricional e acompanhamento psicológico personalizado.
+
+1. Treino Personalizado: Maximizando Potenciais Individuais
+
+Desde o início da jornada na academia, cada membro é recebido por um treinador pessoal. Após uma avaliação inicial, é desenvolvida uma ficha de treino personalizada. Esta ficha é adaptada não apenas às metas específicas de fitness, mas também considera condições físicas e preferências individuais. Os treinos são dinâmicos, mantendo-se desafiadores e motivadores.
+
+2. Agendamento de Acompanhamento Nutricional: Nutrição Sob Medida
+
+Os membros têm a facilidade de agendar consultas regulares com um nutricionista especializado na academia. Durante essas sessões, são discutidos hábitos alimentares, metas de saúde e são estabelecidos planos alimentares personalizados. A relação entre treino e nutrição é cuidadosamente integrada, visando otimizar o desempenho físico e promover uma alimentação saudável.
+
+3. Agendamento de Acompanhamento Psicológico: Cuidando da Saúde Mental
+
+Reconhecendo a importância crucial da saúde mental, a "FitWell" oferece a oportunidade de agendamento para sessões de acompanhamento psicológico. Um profissional especializado está disponível para fornecer suporte emocional, estratégias de gerenciamento de estresse e apoio para manter uma mentalidade positiva durante a jornada de saúde e fitness.
+
+4. Treinos Flexíveis e Variedade de Modalidades: Adaptação à Rotina Pessoal
+
+A academia oferece uma variedade de horários para acomodar as diversas rotinas pessoais de seus membros. Desde treinos matinais até sessões noturnas, a flexibilidade é fundamental para garantir que todos possam tirar o máximo proveito da experiência "FitWell".
+
