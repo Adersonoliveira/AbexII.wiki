@@ -96,3 +96,5 @@ Reconhecendo a importância crucial da saúde mental, a "FitWell" oferece a opor
 
 A academia oferece uma variedade de horários para acomodar as diversas rotinas pessoais de seus membros. Desde treinos matinais até sessões noturnas, a flexibilidade é fundamental para garantir que todos possam tirar o máximo proveito da experiência "FitWell".
 
+![](https://github.com/Adersonoliveira/AbexII/blob/main/usecase-diagram(2).jpeg)
+
