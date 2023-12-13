@@ -1,11 +1,19 @@
+<tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td>
+             <img
+               src=https://github.com/radamesp7/UnoEngenharia-I-2023/blob/main/BRASAO_UNO_AZUL.png align=right
+             width="70"
+             height="85" />
+            </td>
+        </tr>
+        <tr>
+  </tbody> 
 
-# UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
-
-![](https://github.com/Adersonoliveira/AbexII/blob/main/LOGO_UNO_CHAPECO_HORIZONTAL_AZUL.png)
-                                                                                                                               
-
+# UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ 
 # ESCOLA POLITÉCNICA
-# Título: "SISTEMA DE TREINAMENTO E NUTRIÇÃO - SMSF - Sistema de treinamento e nutrição alimentar - STNA"
+                                                                                                                        
+# Título: "_SISTEMA DE TREINAMENTO E NUTRIÇÃO - SMSF - Sistema de treinamento e nutrição alimentar - STNA_"
 # Equipe (engenheiro e desenvolvedores):   
  Anderson Antunes,
  Eduardo Tomazeli,
@@ -258,16 +266,13 @@ Sequências Típicas de Eventos:
 <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
     <thead style="width: 25%; border: 2px solid black;">
         <th style="width: 25%; border: 2px solid black;">
-            Diagrama de Casos de Uso
+            Diagrama de Atividades - UML
         </th>
     </thead>
     <tbody style="width: 25%; border: 2px solid black;">
         <tr>
-            <td colspan="2" class="bold-title">
+            <td style="width: 25%; border: 2px solid black;">
+                <img src="https://raw.githubusercontent.com/Adersonoliveira/AbexII/main/abexII.diagrama.png" width="100%" alt="Diagrama de Casos de Uso - FitWell">
 
-![](https://raw.githubusercontent.com/Adersonoliveira/AbexII/main/abexII.diagrama.png)
-
-  
-  </tbody>
-</table>
+           
 
