@@ -73,8 +73,17 @@ Desenvolvedor/es: Desenvolvedor Full Stack, Desenvolvedor Mobile, Desenvolvedor 
 
 
 
-***
-### Diagrama de Casos de Uso 
+<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+    <thead style="width: 25%; border: 2px solid black;">
+        <th style="width: 25%; border: 2px solid black;">
+            Diagrama de Casos de Uso
+        </th>
+    </thead>
+    <tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td colspan="2" class="bold-title">
+              <b>DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição Textual.)</b>
+
 
 Rotina na Academia "FitWell"
 
