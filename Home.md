@@ -251,12 +251,11 @@ Sequências Típicas de Eventos:
   </table>
 
 
-Agora, a tabela de sequência
-
 
 ### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
+<br>
 
-<<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
     <thead style="width: 25%; border: 2px solid black;">
         <th style="width: 25%; border: 2px solid black;">
             Diagrama de Casos de Uso
@@ -266,7 +265,7 @@ Agora, a tabela de sequência
         <tr>
             <td colspan="2" class="bold-title">
 
-![](https://github.com/Adersonoliveira/AbexII/blob/main/usecase-diagram(2).jpeg)
+![](https://raw.githubusercontent.com/Adersonoliveira/AbexII/main/abexII.diagrama.png)
 
   
   </tbody>
