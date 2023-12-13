@@ -132,11 +132,11 @@ o	Fluxos alternativos do caso de uso;
 o	Descrições mais formais, como diagramas de estado ou de atividade, se a complexidade do caso de uso exigir;
 o	Observações.
 
-### 2.2.2.1 Caso de Uso expandido "Solicitar Lanche":
+### 2.2.2.1 Caso de Uso expandido "solicitação de Treino Personalizado":
 
  <thead style="width: 25%; border: 2px solid black;">
   <th style="width: 25%; border: 2px solid black;">
-    Caso de Uso: Solicitar Lanche <br>
+    Caso de Uso: solicitação treino Personalizado <br>
     Atores: Cliente <br>Caso de Uso: Treino Personalizado
 Atores: Membro
 Propósito: Receber treinamento personalizado para maximizar o potencial individual.
