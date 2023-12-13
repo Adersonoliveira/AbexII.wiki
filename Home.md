@@ -48,7 +48,9 @@ Desenvolvedor/es: Desenvolvedor Full Stack, Desenvolvedor Mobile, Desenvolvedor 
 > Hardware: Processador Qualcomm Snapdragon, 4 GB de RAM, armazenamento interno de 64 GB. Sistema Operacional: Android, iOS. Navegador Web: Google Chrome, Safari. Banco de Dados: SQLite. Linguagens de Programação: Python, JavaScript, Ruby. Frameworks e Bibliotecas: Django (Python), React Native (JavaScript), RubyMotion (Ruby).
 
 3. Operação para Servidores Web:
-> Hardware: Servidores em nuvem. Sistema Operacional: Linux Ubuntu Server. Servidor Web: Nginx, Apache. Banco de Dados: MySQL. Linguagens de Programação: Python, JavaScript, Ruby. Frameworks e Bibliotecas: Django (Python), Node.js (JavaScript), Ruby on Rails (Ruby). A plataforma de operação deve ser suficiente para atender a uma variedade de dispositivos, garantindo a acessibilidade e a usabilidade do sistema para o maior número possível de usuários.                           
+> Hardware: Servidores em nuvem. Sistema Operacional: Linux Ubuntu Server. Servidor Web: Nginx, Apache. Banco de Dados: MySQL. Linguagens de Programação: Python, JavaScript, Ruby. Frameworks e Bibliotecas: Django (Python), Node.js (JavaScript), Ruby on Rails (Ruby). A plataforma de operação deve ser suficiente para atender a uma variedade de dispositivos, garantindo a acessibilidade e a usabilidade do sistema para o maior número possível de usuários.   
+
+                        
 
 # 2.  Requisitos específicos
 
@@ -106,4 +108,129 @@ Reconhecendo a importância crucial da saúde mental, a "FitWell" oferece a opor
 A academia oferece uma variedade de horários para acomodar as diversas rotinas pessoais de seus membros. Desde treinos matinais até sessões noturnas, a flexibilidade é fundamental para garantir que todos possam tirar o máximo proveito da experiência "FitWell".
 
 ![](https://github.com/Adersonoliveira/AbexII/blob/main/usecase-diagram(2).jpeg)
+
+
+### 2.2.2	Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
+```diff
+- Expansão de Casos de Uso, Atividades e Contratos:
+o	Pré-condições para a realização do caso de uso;
+o	Fluxo principal do caso de uso (sucesso), descrito na forma de uma sequência de passos;
+o	Fluxos alternativos do caso de uso;
+o	Descrições mais formais, como diagramas de estado ou de atividade, se a complexidade do caso de uso exigir;
+o	Observações.
+```
+### 2.2.2.1 Caso de Uso expandido "Solicitar Lanche":
+
+ <thead style="width: 25%; border: 2px solid black;">
+  <th style="width: 25%; border: 2px solid black;">
+    Caso de Uso: Solicitar Lanche <br>
+    Atores: Cliente <br>
+    Propósito: Registrar um pedido de alimento e/ou bebida. <br>
+    Descrição: O Cliente chega ao balcão de atendimento e solicita um pedido do cardápio e efetua o pagamento. <br>
+    Tipo: Primário, essencial. <br>
+    Referência (as funções básicas):  R1.1, R1.2, R1.3, R1.6, R1.8, R1.10, R1.11, R1.12
+    <br> 
+    <br>
+    Sequências Típicas de Eventos:
+  </th>
+  </thead>
+  <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+      <thead style="width: 25%; border: 2px solid black;">
+          <th style="width: 25%; border: 2px solid black;">
+              Ação do Ator
+          </th>
+          <th style="width: 25%; border: 2px solid black;">
+              Resposta do Sistema
+          </th>
+      </thead>
+      <tbody style="width: 25%; border: 2px solid black;">
+          <tr>
+              <td style="width: 25%; border: 2px solid black;">
+                  1 - Chegar no balcão para atendimento
+              </td>
+              <td style="width: 25%; border: 2px solid black;">
+              _                             
+              </td>
+          </tr>
+          <tr>
+            <td style="width: 25%; border: 2px solid black;">
+              2 - Solicitar lanche do cardápio e, ou bebida
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+              3 - Informar valor do pedido
+            </td>
+         </tr>
+         <tr>
+            <td style="width: 25%; border: 2px solid black;">
+              4 - Pagar o pedido
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+              5 - Fornecer recibo
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="bold-title">
+              Exceções:
+            </td>
+        </tr>
+        <tr>
+              <td style="width: 25%; border: 2px solid black;">
+                  6 - No passo 2 e 4 o cliente desiste do pedido.
+              </td>
+              <td style="width: 25%; border: 2px solid black;">
+              _                             
+              </td>
+          </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+              7 - No passo 4 não consegue pagar
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+              _                             
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+              8 - No passo 2 não tem o lanche
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+              _                             
+            </td>
+        </tr>
+      </tbody>
+  </table>
+
+
+### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
+
+<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+    <thead style="width: 25%; border: 2px solid black;">
+        <th style="width: 25%; border: 2px solid black;">
+            Diagrama de Atividades - UML
+        </th>
+    </thead>
+    <tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+                <img src=https://github.com/radamesp7/UnoEngenharia-I-2023/blob/main/AtividadesSelecionarLanche.png?raw=true align=middle>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+            
+
+
+
+## 2.3	Requisitos não-funcionais
+
+### 2.3.1	Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)
+```diff
+- Requisitos de desempenho devem ser especificados de forma quantitativa e mensurável.
+```
+
+### 2.3.2	Requisitos de dados persistentes (Sistemas de gerenciamento de banco de dados e modelo de persistência)
+```diff
+- Descrevem-se aqui estruturas lógicas de dados persistentes (que mantém seu valor após a execução do programa) que sejam usadas pelo produto. Cada estrutura de dados pode ser, por exemplo, um arquivo convencional ou uma tabela em um banco de dados.
+```
+
 
