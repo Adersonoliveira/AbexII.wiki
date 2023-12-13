@@ -265,7 +265,8 @@ Agora, a tabela de sequência
     <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                <img src=https://github.com/Adersonoliveira/AbexII/blob/main/abexII.diagrama.png?raw=true align=middle>
+                
+                <img src=https://github.com/radamesp7/UnoEngenharia-I-2023/blob/main/AtividadesSelecionarLanche.png?raw=true align=middle>
             </td>
         </tr>
         <tr>
