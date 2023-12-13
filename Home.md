@@ -145,7 +145,7 @@ Sequências Típicas de Eventos:
     <br> 
     <br>
     Sequências Típicas de Eventos:
- Entendido, vou ajustar a tabela de sequência de eventos, eliminando os elementos relacionados ao pedido de lanche:
+ 
 
 </th>
   </thead>
@@ -256,20 +256,19 @@ Agora, a tabela de sequência
 
 ### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
 
-<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+<<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
     <thead style="width: 25%; border: 2px solid black;">
         <th style="width: 25%; border: 2px solid black;">
-            Diagrama de Atividades - UML
+            Diagrama de Casos de Uso
         </th>
     </thead>
     <tbody style="width: 25%; border: 2px solid black;">
         <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                <img src="https://github.com/Adersonoliveira/AbexII/blob/main/abexII.diagrama.png?raw=true" width="100%" alt="Diagrama de Atividades - UML">
-            </td>
-        </tr>
-    </tbody>
+            <td colspan="2" class="bold-title">
+
+![](https://github.com/Adersonoliveira/AbexII/blob/main/usecase-diagram(2).jpeg)
+
+  
+  </tbody>
 </table>
-
-
 
