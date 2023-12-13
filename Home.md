@@ -109,30 +109,45 @@ A academia oferece uma variedade de horários para acomodar as diversas rotinas 
 
 ![](https://github.com/Adersonoliveira/AbexII/blob/main/usecase-diagram(2).jpeg)
 
+  
+  </tbody>
+</table>
+
+
 
 ### 2.2.2	Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
-```diff
+
 - Expansão de Casos de Uso, Atividades e Contratos:
 o	Pré-condições para a realização do caso de uso;
 o	Fluxo principal do caso de uso (sucesso), descrito na forma de uma sequência de passos;
 o	Fluxos alternativos do caso de uso;
 o	Descrições mais formais, como diagramas de estado ou de atividade, se a complexidade do caso de uso exigir;
 o	Observações.
-```
+
 ### 2.2.2.1 Caso de Uso expandido "Solicitar Lanche":
 
  <thead style="width: 25%; border: 2px solid black;">
   <th style="width: 25%; border: 2px solid black;">
     Caso de Uso: Solicitar Lanche <br>
-    Atores: Cliente <br>
-    Propósito: Registrar um pedido de alimento e/ou bebida. <br>
-    Descrição: O Cliente chega ao balcão de atendimento e solicita um pedido do cardápio e efetua o pagamento. <br>
-    Tipo: Primário, essencial. <br>
-    Referência (as funções básicas):  R1.1, R1.2, R1.3, R1.6, R1.8, R1.10, R1.11, R1.12
+    Atores: Cliente <br>Caso de Uso: Treino Personalizado
+Atores: Membro
+Propósito: Receber treinamento personalizado para maximizar o potencial individual.
+Descrição: O Membro inicia sua jornada na academia, sendo recebido por um treinador pessoal. Após uma avaliação inicial, é desenvolvida uma ficha de treino personalizada, adaptada às metas específicas de fitness, condições físicas e preferências individuais. Os treinos são dinâmicos, desafiadores e motivadores.
+Tipo: Primário, essencial.
+Referência (funções básicas): R1.1, R1.2, R1.3, R1.6, R1.8, R1.10, R1.11, R1.12
+
+Sequências Típicas de Eventos:
+ Membro chega à academia.
+ Membro é recebido por um treinador pessoal.
+ Realização de uma avaliação inicial.
+ Desenvolvimento de uma ficha de treino personalizada.
+ Treinos dinâmicos são realizados.
     <br> 
     <br>
     Sequências Típicas de Eventos:
-  </th>
+ Entendido, vou ajustar a tabela de sequência de eventos, eliminando os elementos relacionados ao pedido de lanche:
+
+</th>
   </thead>
   <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
       <thead style="width: 25%; border: 2px solid black;">
@@ -146,26 +161,61 @@ o	Observações.
       <tbody style="width: 25%; border: 2px solid black;">
           <tr>
               <td style="width: 25%; border: 2px solid black;">
-                  1 - Chegar no balcão para atendimento
+                  1 - Iniciar Jornada na Academia
               </td>
               <td style="width: 25%; border: 2px solid black;">
-              _                             
+                  Membro é recebido por um treinador pessoal.
               </td>
           </tr>
           <tr>
             <td style="width: 25%; border: 2px solid black;">
-              2 - Solicitar lanche do cardápio e, ou bebida
+              2 - Avaliação Inicial;
+                if (Desenvolver Ficha de Treino Personalizada?) then (sim)
+                  Desenvolver Ficha de Treino Personalizada;
+                else (não)
+                  Avaliação Inicial;
+                endif
             </td>
             <td style="width: 25%; border: 2px solid black;">
-              3 - Informar valor do pedido
+              Ficha de Treino Personalizada é desenvolvida, adaptada às metas, condições físicas e preferências do Membro.
             </td>
          </tr>
          <tr>
             <td style="width: 25%; border: 2px solid black;">
-              4 - Pagar o pedido
+              3 - Treino Dinâmico;
             </td>
             <td style="width: 25%; border: 2px solid black;">
-              5 - Fornecer recibo
+              Treinos dinâmicos, desafiadores e motivadores são conduzidos.
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+              4 - Agendar Consulta Nutricional;
+                Discussão de Hábitos Alimentares;
+                Estabelecer Plano Alimentar Personalizado;
+                Integração Treino e Nutrição;
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+              Consultas regulares com nutricionista especializado, discussão de hábitos alimentares, estabelecimento de plano alimentar personalizado, integração entre treino e nutrição.
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+              5 - Agendar Acompanhamento Psicológico;
+                Fornecer Suporte Emocional;
+                Manter Mentalidade Positiva;
+            </td>
+            <td colspan="1" style="width: 25%; border: 2px solid black;">
+              Oportunidade de agendamento para sessões de acompanhamento psicológico, fornecimento de suporte emocional, estratégias de gerenciamento de estresse e manutenção de mentalidade positiva.
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+              6 - Oferecer Treinos Flexíveis;
+                Flexibilidade na Escolha de Horários;
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+              Variedade de horários para acomodar diversas rotinas pessoais, desde treinos matinais até sessões noturnas.
             </td>
         </tr>
         <tr>
@@ -175,30 +225,33 @@ o	Observações.
         </tr>
         <tr>
               <td style="width: 25%; border: 2px solid black;">
-                  6 - No passo 2 e 4 o cliente desiste do pedido.
+                  7 - Membro desiste do treino ou consulta nutricional.
               </td>
               <td style="width: 25%; border: 2px solid black;">
-              _                             
+                  Membro decide não prosseguir com o treino personalizado ou consulta nutricional.
               </td>
           </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-              7 - No passo 4 não consegue pagar
+              8 - Membro não consegue agendar consulta nutricional ou discussão de hábitos alimentares.
             </td>
             <td style="width: 25%; border: 2px solid black;">
-              _                             
+              Membro não consegue agendar consulta nutricional ou discussão de hábitos alimentares.
             </td>
         </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-              8 - No passo 2 não tem o lanche
+              9 - Membro não recebe treinos flexíveis ou variedade de modalidades conforme sua rotina pessoal.
             </td>
             <td style="width: 25%; border: 2px solid black;">
-              _                             
+              Membro não recebe treinos flexíveis ou variedade de modalidades conforme sua rotina pessoal.
             </td>
         </tr>
       </tbody>
   </table>
+
+
+Agora, a tabela de sequência
 
 
 ### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
@@ -212,25 +265,11 @@ o	Observações.
     <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                <img src=https://github.com/radamesp7/UnoEngenharia-I-2023/blob/main/AtividadesSelecionarLanche.png?raw=true align=middle>
+                <img src=https://github.com/Adersonoliveira/AbexII/blob/main/abexII.diagrama.png?raw=true align=middle>
             </td>
         </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
             
-
-
-
-## 2.3	Requisitos não-funcionais
-
-### 2.3.1	Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)
-```diff
-- Requisitos de desempenho devem ser especificados de forma quantitativa e mensurável.
-```
-
-### 2.3.2	Requisitos de dados persistentes (Sistemas de gerenciamento de banco de dados e modelo de persistência)
-```diff
-- Descrevem-se aqui estruturas lógicas de dados persistentes (que mantém seu valor após a execução do programa) que sejam usadas pelo produto. Cada estrutura de dados pode ser, por exemplo, um arquivo convencional ou uma tabela em um banco de dados.
-```
 
 
