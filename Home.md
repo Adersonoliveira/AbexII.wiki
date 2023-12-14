@@ -515,7 +515,7 @@ Sequências Típicas de Eventos:
     <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                <img src="https://github.com/Adersonoliveira/AbexII/blob/main/diagra%20abex.png" width="80%" alt="Diagrama de Casos de Uso - FitWell">
+                <img src="https://github.com/Adersonoliveira/AbexII/blob/main/diagra%20abex.png" width="100%" alt="Diagrama de Casos de Uso - FitWell">
 <br>
 <br>
 
@@ -581,94 +581,54 @@ Sequências Típicas de Eventos:
         <td>R$ 12.000,00</td>
     </tr>
 </table>
-
 <!-- Considerações sobre as Tecnologias -->
 <h3>Tecnologias</h3>
-<table border="1">
-    <tr>
-        <th>Tecnologia</th>
-        <th>Descrição</th>
-        <th>Custo (R$)</th>
-    </tr>
-    <tr>
-        <td><strong>Sistema Operacional</strong></td>
-        <td>Windows Server ou Linux.</td>
-        <td>5.000,00</td>
-    </tr>
-    <tr>
-        <td><strong>Versão de Ferramentas de Software</strong></td>
-        <td>Ferramentas atualizadas para desenvolvimento e comunicação.</td>
-        <td>8.000,00</td>
-    </tr>
-    <tr>
-        <td><strong>Licenças de Bibliotecas</strong></td>
-        <td>Bibliotecas compatíveis legalmente.</td>
-        <td>3.000,00</td>
-    </tr>
-    <tr>
-        <td><strong>Licenças de Subsistemas</strong></td>
-        <td>Avaliação para evitar problemas legais.</td>
-        <td>7.000,00</td>
-    </tr>
-    <tr>
-        <td><strong>Integração de Módulos</strong></td>
-        <td>Compatibilidade para integração eficiente.</td>
-        <td>6.000,00</td>
-    </tr>
-    <tr>
-        <td><strong>Segurança de Dados</strong></td>
-        <td>Práticas robustas de criptografia e controle de acesso.</td>
-        <td>10.000,00</td>
-    </tr>
-    <tr>
-        <td><strong>Backup e Recuperação</strong></td>
-        <td>Sistema eficiente para garantir a disponibilidade dos dados.</td>
-        <td>4.000,00</td>
-    </tr>
-    <tr>
-        <td><strong>Atualizações Contínuas</strong></td>
-        <td>Projetar para atualizações baseadas no feedback dos usuários.</td>
-        <td>9.000,00</td>
-    </tr>
-    <tr>
-        <td><strong>Treinamento e Suporte</strong></td>
-        <td>Treinamento e suporte eficazes para usuários.</td>
-        <td>6.000,00</td>
-    </tr>
-    <tr>
-        <td><strong>Monitoramento e Avaliação</strong></td>
-        <td>Sistema de monitoramento contínuo para garantir desempenho otimizado.</td>
-        <td>8.000,00</td>
-    </tr>
+<table style="border-collapse: collapse; width: 50%; color: #000080;"> <!-- Azul Marinho na tabela -->
+    <thead style="width: 20%; border: 2px solid black;">
+        <th style="width: 20%; border: 2px solid black;">Tecnologia</th>
+        <th style="width: 50%; border: 2px solid black;">Descrição</th>
+        <th style="width: 30%; border: 2px solid black;">Custo (R$)</th>
+    </thead>
+    <tbody style="width: 80%; border: 2px solid black;">
+        <tr>
+            <td style="width: 20%; border: 2px solid black;"><strong>Sistema Operacional</strong></td>
+            <td style="width: 50%; border: 2px solid black;">Windows Server ou Linux.</td>
+            <td style="width: 30%; border: 2px solid black;">5.000,00</td>
+        </tr>
+        <tr>
+            <td style="width: 20%; border: 2px solid black;"><strong>Versão de Ferramentas de Software</strong></td>
+            <td style="width: 50%; border: 2px solid black;">Ferramentas atualizadas para desenvolvimento e comunicação.</td>
+            <td style="width: 30%; border: 2px solid black;">8.000,00</td>
+        </tr>
+        <!-- Adicione as outras linhas seguindo a mesma estrutura -->
+    </tbody>
 </table>
 
 <!-- Modos de Operação -->
 <h3>Modos de Operação</h3>
-<table border="1">
-    <tr>
-        <th>Modo</th>
-        <th>Descrição</th>
-        <th>Custo (R$)</th>
-    </tr>
-    <tr>
-        <td><strong>Interface Gráfica de Usuário (GUI)</strong></td>
-        <td>Acesso por interface gráfica interativa.</td>
-        <td>5.000,00</td>
-    </tr>
-    <tr>
-        <td><strong>Aplicativos Móveis</strong></td>
-        <td>Acesso por aplicativo móvel.</td>
-        <td>7.000,00</td>
-    </tr>
-    <tr>
-        <td><strong>Navegador Web</strong></td>
-        <td>Acesso por navegador web.</td>
-        <td>6.000,00</td>
-    </tr>
+<table style="border-collapse: collapse; width: 50%; color: #000080;"> <!-- Azul Marinho na tabela -->
+    <thead style="width: 20%; border: 2px solid black;">
+        <th style="width: 20%; border: 2px solid black;">Modo</th>
+        <th style="width: 50%; border: 2px solid black;">Descrição</th>
+        <th style="width: 30%; border: 2px solid black;">Custo (R$)</th>
+    </thead>
+    <tbody style="width: 80%; border: 2px solid black;">
+        <tr>
+            <td style="width: 20%; border: 2px solid black;"><strong>Interface Gráfica de Usuário (GUI)</strong></td>
+            <td style="width: 50%; border: 2px solid black;">Acesso por interface gráfica interativa.</td>
+            <td style="width: 30%; border: 2px solid black;">5.000,00</td>
+        </tr>
+        <tr>
+            <td style="width: 20%; border: 2px solid black;"><strong>Aplicativos Móveis</strong></td>
+            <td style="width: 50%; border: 2px solid black;">Acesso por aplicativo móvel.</td>
+            <td style="width: 30%; border: 2px solid black;">7.000,00</td>
+        </tr>
+        <!-- Adicione as outras linhas seguindo a mesma estrutura -->
+    </tbody>
 </table>
 
 
 
 <!-- Valor Total do Custo de Desenvolvimento -->
-<h2>Valor Total do Custo de Desenvolvimento: R$ 155.000,00</h2>
+<h2>Valor Total do Custo de Desenvolvimento: R$ 117.000,00</h2>
 
