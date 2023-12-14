@@ -74,7 +74,7 @@ Desenvolvedor/es: Desenvolvedor Full Stack, Desenvolvedor Mobile, Desenvolvedor 
         <thead>
             <tr>
                 <th colspan="4">
-                   REPRESENTAÇÃO DO APLICATIVO
+                    REPRESENTAÇÃO DO APLICATIVO
                 </th>
             </tr>
         </thead>
@@ -89,12 +89,14 @@ Desenvolvedor/es: Desenvolvedor Full Stack, Desenvolvedor Mobile, Desenvolvedor 
                 <td>
                     <img src="https://github.com/Adersonoliveira/AbexII/blob/main/2.png?raw=true" alt="Imagem 2">
                 </td>
+                <tr>
                 <td>
                     <img src="https://github.com/Adersonoliveira/AbexII/blob/main/3.png?raw=true" alt="Imagem 3">
                 </td>
                 <td>
                     <img src="https://github.com/Adersonoliveira/AbexII/blob/main/4.png?raw=true" alt="Imagem 4">
                 </td>
+             </tr>
             </tr>
         </tbody>
     </table>
