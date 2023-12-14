@@ -77,6 +77,32 @@ Desenvolvedor/es: Desenvolvedor Full Stack, Desenvolvedor Mobile, Desenvolvedor 
 **Modo de operação baseado em navegador web:** o sistema é acessado por meio de um navegador web em um dispositivo conectado à internet. Os usuários interagem com o sistema por meio de uma interface web.Exemplo: o sistema de controle de lanches é acessado por meio de um site, onde os usuários podem fazer pedidos, gerenciar suas preferências e acompanhar o status dos pedidos.
 
 ### 1.5.2	Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
+<table border="1">
+    <tr>
+        <th>Requisito</th>
+        <th>Descrição</th>
+    </tr>
+    <tr>
+        <td>Aspectos Legais</td>
+        <td>
+            Garantir que as práticas da academia estejam em conformidade com a legislação relacionada à saúde, segurança e privacidade dos membros. Certificar-se de que as fichas de treino, consultas nutricionais e sessões psicológicas estejam em conformidade com regulamentações pertinentes.
+        </td>
+    </tr>
+    <tr>
+        <td>Ambiente de Operação Crítica</td>
+        <td>
+            Considerar a academia como um ambiente de operação crítica, onde a saúde e bem-estar dos membros são prioritários. Implementar medidas para garantir a disponibilidade contínua dos serviços de treino, acompanhamento nutricional e sessões psicológicas, minimizando interrupções.
+        </td>
+    </tr>
+    <tr>
+        <td>Protocolos de Comunicação Específicos</td>
+        <td>
+            Adotar protocolos de comunicação específicos para garantir a integração eficiente entre os diferentes serviços oferecidos pela academia. Certificar-se de que a comunicação entre treinadores, nutricionistas, profissionais de saúde mental e membros seja segura e eficaz.
+        </td>
+    </tr>
+</table>
+
+
   
 
 ## 1.6	Funções do produto (Funções básicas, R1.1 ..., R1.2 … No geral, o que o sistema deve fazer?)
