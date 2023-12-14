@@ -68,13 +68,20 @@ Desenvolvedor/es: Desenvolvedor Full Stack, Desenvolvedor Mobile, Desenvolvedor 
 `- Descreve-se aqui, de forma detalhada, todas as entradas e saídas do produto`
 
 ### 2.1.2 Requisitos para interfaces gráficas de usuário (mokups/wireframes)
-`- Sugere-se, no caso de interfaces gráficas, a inclusão dos seguintes elementos:
-●	Um esboço do layout gráfico sugerido para a interface;
-●	Uma descrição dos relacionamentos com outras interfaces;
-●	Um diagrama de estados/atividades, caso necessário para melhor entender-se o comportamento requerido da interface;
-●	Uma lista dos campos de dados da interface;
-●	Uma lista dos comandos da interface;
-●	BPM;`
+<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+    <thead style="width: 25%; border: 2px solid black;">
+        <th style="width: 25%; border: 2px solid black;">
+            Diagrama de Atividades - UML
+        </th>
+    </thead>
+    <tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+                <img src=https://github.com/radamesp7/UnoEngenharia-I-2023/blob/main/AtividadesSelecionarLanche.png?raw=true align=middle>
+            </td>
+        </tr>
+        <tr>
+
 
 ## 2.2 Requisitos funcionais
 
