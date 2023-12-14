@@ -77,13 +77,72 @@ Desenvolvedor/es: Desenvolvedor Full Stack, Desenvolvedor Mobile, Desenvolvedor 
 **Modo de operação baseado em navegador web:** o sistema é acessado por meio de um navegador web em um dispositivo conectado à internet. Os usuários interagem com o sistema por meio de uma interface web.Exemplo: o sistema de controle de lanches é acessado por meio de um site, onde os usuários podem fazer pedidos, gerenciar suas preferências e acompanhar o status dos pedidos.
 
 ### 1.5.2	Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
-```diff
-- Definem-se aqui possíveis requisitos de adaptação do produto aos ambientes particulares onde ele será implantado. Por exemplo, parâmetros e métodos de configuração requeridos para ambientes específicos devem ser descritos aqui.
-```
-Definem-se aqui possíveis requisitos de adaptação do produto aos ambientes particulares onde ele será implantado. Por exemplo, parâmetros e métodos de configuração requeridos para ambientes específicos devem ser descritos aqui.
-
-Número de ordem	Requisito	Detalhes
-1	Configuração de ticket de venda e da Nota Fiscal Eletrônica	Configuração dos campos de formulário com interface responsiva.
+  <table border="1">
+        <tr>
+            <th>Hipótese</th>
+            <th>Considerações</th>
+        </tr>
+        <tr>
+            <td>Sistema Operacional</td>
+            <td>
+                O sistema operacional ideal para suportar as operações da Academia "FitWell" seria aquele que oferece estabilidade e segurança. Recomenda-se a utilização de sistemas operacionais amplamente reconhecidos, como Windows Server ou Linux, garantindo uma base sólida para as aplicações.
+            </td>
+        </tr>
+        <tr>
+            <td>Versão de Ferramentas de Software</td>
+            <td>
+                As ferramentas de software utilizadas devem ser atualizadas para garantir a eficiência e segurança do sistema. Recomenda-se o uso de ferramentas populares e atualizadas para o desenvolvimento, gerenciamento de banco de dados e comunicação entre os diferentes subsistemas.
+            </td>
+        </tr>
+        <tr>
+            <td>Licenças de Bibliotecas</td>
+            <td>
+                Todas as bibliotecas utilizadas no desenvolvimento do sistema devem operar sob licenças que permitam sua integração e distribuição sem violar questões legais. Recomenda-se a verificação cuidadosa das licenças de bibliotecas de terceiros para garantir conformidade.
+            </td>
+        </tr>
+        <tr>
+            <td>Licenças de Subsistemas</td>
+            <td>
+                Os subsistemas, como os aplicativos de agendamento e acompanhamento, devem possuir licenças adequadas para operar dentro do ambiente da academia. Será necessário avaliar as licenças de software para garantir conformidade legal e evitar possíveis problemas futuros.
+            </td>
+        </tr>
+        <tr>
+            <td>Integração de Módulos</td>
+            <td>
+                Para a integração eficiente dos módulos, é necessário garantir a compatibilidade entre as versões de software e bibliotecas utilizadas em cada componente do sistema. Um cuidado especial deve ser dado à integração entre o sistema operacional, aplicativos e subsistemas.
+            </td>
+        </tr>
+        <tr>
+            <td>Segurança de Dados</td>
+            <td>
+                Dada a natureza sensível das informações dos membros, é vital implementar medidas de segurança robustas. O sistema deve adotar práticas de criptografia, controle de acesso e auditoria para proteger a privacidade e integridade dos dados.
+            </td>
+        </tr>
+        <tr>
+            <td>Backup e Recuperação</td>
+            <td>
+                Um sistema eficiente de backup e recuperação deve ser implementado para garantir a disponibilidade contínua dos dados. Isso inclui backups regulares dos dados do cliente, planos de treino, informações nutricionais e registros de acompanhamento psicológico.
+            </td>
+        </tr>
+        <tr>
+            <td>Atualizações Contínuas</td>
+            <td>
+                O sistema deve ser projetado para permitir atualizações contínuas, incorporando feedback dos usuários e adaptando-se às mudanças nas práticas de saúde e fitness. Uma abordagem ágil ao desenvolvimento garantirá a evolução constante do sistema.
+            </td>
+        </tr>
+        <tr>
+            <td>Treinamento e Suporte</td>
+            <td>
+                Será necessário fornecer treinamento adequado para os usuários do sistema, incluindo treinadores pessoais, nutricionistas e profissionais de saúde mental. Um suporte eficaz deve ser estabelecido para lidar com dúvidas e problemas técnicos, garantindo a eficiência operacional.
+            </td>
+        </tr>
+        <tr>
+            <td>Monitoramento e Avaliação</td>
+            <td>
+                Um sistema de monitoramento contínuo deve ser implementado para avaliar o desempenho do sistema, identificar possíveis gargalos e garantir uma experiência contínua e otimizada para os membros da academia.
+            </td>
+        </tr>
+    </table>
 
 ## 1.6	Funções do produto (Funções básicas, R1.1 ..., R1.2 … No geral, o que o sistema deve fazer?)
 ```diff
