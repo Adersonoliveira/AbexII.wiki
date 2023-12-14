@@ -68,19 +68,33 @@ Desenvolvedor/es: Desenvolvedor Full Stack, Desenvolvedor Mobile, Desenvolvedor 
 `- Descreve-se aqui, de forma detalhada, todas as entradas e saídas do produto`
 
 ### 2.1.2 Requisitos para interfaces gráficas de usuário (mokups/wireframes)
-<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
-    <thead style="width: 25%; border: 2px solid black;">
-        <th style="width: 25%; border: 2px solid black;">
-            Diagrama de Atividades - UML
-        </th>
-    </thead>
-    <tbody style="width: 25%; border: 2px solid black;">
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                <img src=https://github.com/Adersonoliveira/AbexII/blob/main/1.png?raw=true align=middle>
-            </td>
-        </tr>
-        <tr>
+   
+
+  <table>
+        <thead>
+            <tr>
+                <th colspan="4">
+                   REPRESENTAÇÃO DO APLICATIVO
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <img src="https://github.com/Adersonoliveira/AbexII/blob/main/1.png?raw=true" alt="Imagem 1">
+                </td>
+                <td>
+                    <img src="https://github.com/Adersonoliveira/AbexII/blob/main/2.png?raw=true" alt="Imagem 2">
+                </td>
+                <td>
+                    <img src="https://github.com/Adersonoliveira/AbexII/blob/main/3.png?raw=true" alt="Imagem 3">
+                </td>
+                <td>
+                    <img src="https://github.com/Adersonoliveira/AbexII/blob/main/4.png?raw=true" alt="Imagem 4">
+                </td>
+            </tr>
+        </tbody>
+    </table>
 
 
 ## 2.2 Requisitos funcionais
