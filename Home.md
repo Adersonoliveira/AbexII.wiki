@@ -113,7 +113,6 @@ No geral, o sistema deve fazer:
 ```
 
 ## Principais características dos grupos de usuários esperados:
-
 <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
     <thead style="width: 25%; border: 2px solid black;">
         <th style="width: 25%; border: 2px solid black;">
@@ -126,30 +125,31 @@ No geral, o sistema deve fazer:
     <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                Clientes:
+                Clientes FitWell:
             </td>
             <td style="width: 25%; border: 2px solid black;">
-                Os usuários finais que acessam o sistema para fazer pedidos de lanches. Os clientes terão acesso a funcionalidades específicas do sistema, como visualizar o cardápio, fazer pedidos, acompanhar o status dos pedidos e fazer pagamentos. Os clientes podem usar o sistema com frequência variável, dependendo de sua preferência e necessidade de fazer pedidos de lanches. Podem variar em nível de instrução, desde usuários com nível básico, até usuários com nível de instrução mais elevado. Conhecimento básico sobre o processo de fazer pedidos de lanches, como selecionar itens, personalizar pedidos e acompanhar o status dos pedidos.
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                Atendentes/Cozinheiro/as
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-                Os funcionários responsáveis por receber os pedidos dos clientes e gerenciar o processo de preparação e entrega dos lanches. Os atendentes terão acesso a funcionalidades adicionais, como confirmar pedidos, atualizar o status dos pedidos e gerenciar o estoque. Os atendentes usarão o sistema de forma contínua durante o horário de trabalho para gerenciar os pedidos e o fluxo de trabalho. Nível de instrução médio ou equivalente. Bom conhecimento do processo de negócio de atendimento de pedidos de lanches e sejam proficientes em informática para realizar suas tarefas diárias.
+                Membros que participam da academia e utilizam nosso sistema para aprimorar sua experiência. Eles podem visualizar os serviços oferecidos, agendar treinos personalizados, consultar informações nutricionais e manter-se atualizados sobre eventos e atividades especiais. A frequência de uso varia conforme suas preferências e necessidades individuais, com diferentes níveis de instrução sobre o processo de saúde e fitness.
             </td>
         </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                Caixa(Gerentes)
+                Instrutores de Treino/Nutricionistas:
             </td>
             <td style="width: 25%; border: 2px solid black;">
-                Os responsáveis pela supervisão e administração do sistema, gerenciando o estoque, preços, relatórios e outras tarefas relacionadas. Os gerentes terão permissões mais amplas, podendo acessar todas as funcionalidades do sistema, incluindo a administração de usuários, relatórios e configurações gerais. Os gerentes usarão o sistema regularmente para monitorar as operações, gerar relatórios e tomar decisões relacionadas ao negócio.  Nível de instrução mais elevado, como graduação ou experiência profissional relevante. Proficiência no processo de negócio e proficiência em informática. Amplo conhecimento do processo de negócio, incluindo operações, finanças e relatórios. Devem ter boa proficiência em informática para gerenciar efetivamente o sistema e suas configurações.
+                Profissionais especializados responsáveis por criar e conduzir treinos personalizados, oferecer suporte nutricional e acompanhar o progresso dos clientes. Eles utilizam o sistema para agendar consultas, atualizar planos de treino, registrar informações nutricionais e manter comunicação com os membros. Necessitam de conhecimento especializado em suas áreas e habilidades em informática para otimizar suas tarefas diárias.
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+                Gerentes FitWell:
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+                Indivíduos responsáveis pela administração da academia, supervisionando operações, gerenciando equipes, ajustando preços e utilizando relatórios para tomar decisões estratégicas. Eles têm acesso completo ao sistema para administrar usuários, visualizar relatórios detalhados e configurar ajustes gerais. O nível de instrução é mais elevado, com proficiência em informática essencial para eficácia na gestão do sistema e suas configurações.
             </td>
         </tr>
     </tbody>
 </table>
+
 
 
 
@@ -345,106 +345,53 @@ Sequências Típicas de Eventos:
 
 </th>
   </thead>
-  <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
-      <thead style="width: 25%; border: 2px solid black;">
-          <th style="width: 25%; border: 2px solid black;">
-              Ação do Ator
-          </th>
-          <th style="width: 25%; border: 2px solid black;">
-              Resposta do Sistema
-          </th>
-      </thead>
-      <tbody style="width: 25%; border: 2px solid black;">
-          <tr>
-              <td style="width: 25%; border: 2px solid black;">
-                  1 - Iniciar Jornada na Academia
-              </td>
-              <td style="width: 25%; border: 2px solid black;">
-                  Membro é recebido por um treinador pessoal.
-              </td>
-          </tr>
-          <tr>
-            <td style="width: 25%; border: 2px solid black;">
-              2 - Avaliação Inicial;
-                if (Desenvolver Ficha de Treino Personalizada?) then (sim)
-                  Desenvolver Ficha de Treino Personalizada;
-                else (não)
-                  Avaliação Inicial;
-                endif
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-              Ficha de Treino Personalizada é desenvolvida, adaptada às metas, condições físicas e preferências do Membro.
-            </td>
-         </tr>
-         <tr>
-            <td style="width: 25%; border: 2px solid black;">
-              3 - Treino Dinâmico;
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-              Treinos dinâmicos, desafiadores e motivadores são conduzidos.
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-              4 - Agendar Consulta Nutricional;
-                Discussão de Hábitos Alimentares;
-                Estabelecer Plano Alimentar Personalizado;
-                Integração Treino e Nutrição;
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-              Consultas regulares com nutricionista especializado, discussão de hábitos alimentares, estabelecimento de plano alimentar personalizado, integração entre treino e nutrição.
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-              5 - Agendar Acompanhamento Psicológico;
-                Fornecer Suporte Emocional;
-                Manter Mentalidade Positiva;
-            </td>
-            <td colspan="1" style="width: 25%; border: 2px solid black;">
-              Oportunidade de agendamento para sessões de acompanhamento psicológico, fornecimento de suporte emocional, estratégias de gerenciamento de estresse e manutenção de mentalidade positiva.
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-              6 - Oferecer Treinos Flexíveis;
-                Flexibilidade na Escolha de Horários;
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-              Variedade de horários para acomodar diversas rotinas pessoais, desde treinos matinais até sessões noturnas.
-            </td>
-        </tr>
-        <tr>
-            <td colspan="2" class="bold-title">
-              Exceções:
-            </td>
-        </tr>
-        <tr>
-              <td style="width: 25%; border: 2px solid black;">
-                  7 - Membro desiste do treino ou consulta nutricional.
-              </td>
-              <td style="width: 25%; border: 2px solid black;">
-                  Membro decide não prosseguir com o treino personalizado ou consulta nutricional.
-              </td>
-          </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-              8 - Membro não consegue agendar consulta nutricional ou discussão de hábitos alimentares.
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-              Membro não consegue agendar consulta nutricional ou discussão de hábitos alimentares.
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-              9 - Membro não recebe treinos flexíveis ou variedade de modalidades conforme sua rotina pessoal.
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-              Membro não recebe treinos flexíveis ou variedade de modalidades conforme sua rotina pessoal.
-            </td>
-        </tr>
-      </tbody>
-  </table>
+ <table border="1">
+    <tr>
+        <th>Ação do Ator</th>
+        <th>Resposta do Sistema</th>
+    </tr>
+    <tr>
+        <td>1 - Iniciar Jornada na Academia</td>
+        <td>Membro é recebido por um treinador pessoal.</td>
+    </tr>
+    <tr>
+        <td>2 - Avaliação Inicial;</td>
+        <td>Se (Desenvolver Ficha de Treino Personalizada?) então Desenvolver Ficha de Treino Personalizada; Senão Avaliação Inicial;<br>Ficha de Treino Personalizada é desenvolvida, adaptada às metas, condições físicas e preferências do Membro.</td>
+    </tr>
+    <tr>
+        <td>3 - Treino Dinâmico;</td>
+        <td>Treinos dinâmicos, desafiadores e motivadores são conduzidos.</td>
+    </tr>
+    <tr>
+        <td>4 - Agendar Consulta Nutricional; Discussão de Hábitos Alimentares; Estabelecer Plano Alimentar Personalizado; Integração Treino e Nutrição;</td>
+        <td>Consultas regulares com nutricionista especializado, discussão de hábitos alimentares, estabelecimento de plano alimentar personalizado, integração entre treino e nutrição.</td>
+    </tr>
+    <tr>
+        <td>5 - Agendar Acompanhamento Psicológico; Fornecer Suporte Emocional; Manter Mentalidade Positiva;</td>
+        <td>Oportunidade de agendamento para sessões de acompanhamento psicológico, fornecimento de suporte emocional, estratégias de gerenciamento de estresse e manutenção de mentalidade positiva.</td>
+    </tr>
+    <tr>
+        <td>6 - Oferecer Treinos Flexíveis; Flexibilidade na Escolha de Horários;</td>
+        <td>Variedade de horários para acomodar diversas rotinas pessoais, desde treinos matinais até sessões noturnas.</td>
+    </tr>
+    <tr>
+        <td>Exceções:</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>7 - Membro desiste do treino ou consulta nutricional.</td>
+        <td>Membro decide não prosseguir com o treino personalizado ou consulta nutricional.</td>
+    </tr>
+    <tr>
+        <td>8 - Membro não consegue agendar consulta nutricional ou discussão de hábitos alimentares.</td>
+        <td>Membro não consegue agendar consulta nutricional ou discussão de hábitos alimentares.</td>
+    </tr>
+    <tr>
+        <td>9 - Membro não recebe treinos flexíveis ou variedade de modalidades conforme sua rotina pessoal.</td>
+        <td>Membro não recebe treinos flexíveis ou variedade de modalidades conforme sua rotina pessoal.</td>
+    </tr>
+</table>
+
 
 
 
