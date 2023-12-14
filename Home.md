@@ -517,5 +517,91 @@ Sequências Típicas de Eventos:
             <td style="width: 25%; border: 2px solid black;">
                 <img src="https://github.com/Adersonoliveira/AbexII/blob/main/diagra%20abex.png" width="100%" alt="Diagrama de Casos de Uso - FitWell">
 
-           
+# 3	Análise de UCP
+```diff
+- Com as tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case Points - UCP. (COCOMO, Planning Poker e APF).Descreve-se aqui uma primeira visão das tecnologias para operacionalização.
+```
+
+<!-- Tabela de Escopo de Valor do Produto -->
+<h3>Tabela de Escopo de Valor do Produto</h3>
+<table border="1">
+    <tr>
+        <th>Use Case</th>
+        <th>Complexidade</th>
+        <th>Custo (em Reais)</th>
+    </tr>
+    <tr>
+        <td>Treino Personalizado</td>
+        <td>Alta</td>
+        <td>R$ 10.000,00</td>
+    </tr>
+    <tr>
+        <td>Acompanhamento Nutricional</td>
+        <td>Média</td>
+        <td>R$ 7.000,00</td>
+    </tr>
+    <tr>
+        <td>Acompanhamento Psicológico</td>
+        <td>Alta</td>
+        <td>R$ 12.000,00</td>
+    </tr>
+    <tr>
+        <td>Treinos Flexíveis e Variedade de Modalidades</td>
+        <td>Média</td>
+        <td>R$ 8.000,00</td>
+    </tr>
+</table>
+
+<!-- Tabela de Tempo de Desenvolvimento -->
+<h3>Tabela de Tempo de Desenvolvimento</h3>
+<table border="1">
+    <tr>
+        <th>Atividade</th>
+        <th>Tempo (em semanas)</th>
+        <th>Custo (em Reais)</th>
+    </tr>
+    <tr>
+        <td>Desenvolvimento do Treino Personalizado</td>
+        <td>4</td>
+        <td>R$ 15.000,00</td>
+    </tr>
+    <tr>
+        <td>Implementação do Acompanhamento Nutricional</td>
+        <td>3</td>
+        <td>R$ 10.000,00</td>
+    </tr>
+    <tr>
+        <td>Integração do Acompanhamento Psicológico</td>
+        <td>5</td>
+        <td>R$ 18.000,00</td>
+    </tr>
+    <tr>
+        <td>Desenvolvimento de Treinos Flexíveis</td>
+        <td>4</td>
+        <td>R$ 12.000,00</td>
+    </tr>
+</table>
+
+<!-- Considerações sobre as Tecnologias -->
+<h3>Considerações sobre as Tecnologias</h3>
+<ul>
+    <li><strong>Sistema Operacional:</strong> Recomenda-se a utilização de sistemas operacionais estáveis e seguros, como Windows Server ou Linux. Custo estimado: R$ 5.000,00.</li>
+    <li><strong>Versão de Ferramentas de Software:</strong> Utilizar ferramentas atualizadas para desenvolvimento, gerenciamento de banco de dados e comunicação entre subsistemas. Custo estimado: R$ 8.000,00.</li>
+    <li><strong>Licenças de Bibliotecas:</strong> Todas as bibliotecas devem operar sob licenças compatíveis para garantir conformidade legal. Custo estimado: R$ 3.000,00.</li>
+    <li><strong>Licenças de Subsistemas:</strong> Avaliar as licenças dos aplicativos de agendamento e acompanhamento para evitar problemas legais. Custo estimado: R$ 7.000,00.</li>
+    <li><strong>Integração de Módulos:</strong> Garantir compatibilidade entre as versões de software e bibliotecas para uma integração eficiente. Custo estimado: R$ 6.000,00.</li>
+    <li><strong>Segurança de Dados:</strong> Implementar práticas robustas de criptografia, controle de acesso e auditoria para proteger informações sensíveis dos membros. Custo estimado: R$ 10.000,00.</li>
+    <li><strong>Backup e Recuperação:</strong> Estabelecer um sistema eficiente para garantir a disponibilidade contínua dos dados, incluindo informações nutricionais e registros psicológicos. Custo estimado: R$ 4.000,00.</li>
+    <li><strong>Atualizações Contínuas:</strong> Projetar o sistema para permitir atualizações contínuas com base no feedback dos usuários e mudanças nas práticas de saúde e fitness. Custo estimado: R$ 9.000,00.</li>
+    <li><strong>Treinamento e Suporte:</strong> Fornecer treinamento adequado e suporte eficaz para usuários, incluindo treinadores, nutricionistas e profissionais de saúde mental. Custo estimado: R$ 6.000,00.</li>
+    <li><strong>Monitoramento e Avaliação:</strong> Implementar um sistema de monitoramento contínuo para avaliar o desempenho do sistema e garantir uma experiência otimizada para os membros. Custo estimado: R$ 8.000,00.</li>
+</ul>
+
+<!-- Modos de Operação -->
+<h3>Modos de Operação</h3>
+<ul>
+    <li><strong>Interface Gráfica de Usuário (GUI):</strong> O sistema é acessado por meio de uma interface gráfica interativa, como botões, menus e janelas. Custo estimado: R$ 5.000,00.</li>
+    <li><strong>Aplicativos Móveis:</strong> Os usuários acessam o sistema por meio de um aplicativo móvel instalado em dispositivos móveis. Custo estimado: R$ 7.000,00.</li>
+    <li><strong>Navegador Web:</strong> Acesso ao sistema por meio de um navegador web em dispositivos conectados à internet. Custo estimado: R$ 6.000,00.</li>
+</ul>
 
