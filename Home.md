@@ -407,7 +407,7 @@ Sequências Típicas de Eventos:
     <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                <img src="https://raw.githubusercontent.com/Adersonoliveira/AbexII/main/abexII.diagrama.png" width="100%" alt="Diagrama de Casos de Uso - FitWell">
+                <img src="https://github.com/Adersonoliveira/AbexII/blob/main/diagra%20abex.png" width="100%" alt="Diagrama de Casos de Uso - FitWell">
 
            
 
