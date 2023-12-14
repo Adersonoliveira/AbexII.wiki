@@ -503,13 +503,13 @@ Sequências Típicas de Eventos:
 
 
 
-### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
+### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Item 2.2.2.1:
 <br>
 
 <table style="border-collapse: collapse; width: 70%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
     <thead style="width: 25%; border: 2px solid black;">
         <th style="width: 25%; border: 2px solid black;">
-            Diagrama de Atividades - UML
+             Modelo Conceitual - Diagrama de Atividades - UML
         </th>
     </thead>
     <tbody style="width: 25%; border: 2px solid black;">
