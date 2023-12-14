@@ -506,7 +506,7 @@ Sequências Típicas de Eventos:
 ### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
 <br>
 
-<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+<table style="border-collapse: collapse; width: 70%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
     <thead style="width: 25%; border: 2px solid black;">
         <th style="width: 25%; border: 2px solid black;">
             Diagrama de Atividades - UML
@@ -516,11 +516,11 @@ Sequências Típicas de Eventos:
         <tr>
             <td style="width: 25%; border: 2px solid black;">
                 <img src="https://github.com/Adersonoliveira/AbexII/blob/main/diagra%20abex.png" width="100%" alt="Diagrama de Casos de Uso - FitWell">
+<br>
+<br>
 
-# 3	Análise de UCP
-```diff
-- Com as tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case Points - UCP. (COCOMO, Planning Poker e APF).Descreve-se aqui uma primeira visão das tecnologias para operacionalização.
-```
+# 3 Análise de UCP
+
 
 <!-- Tabela de Escopo de Valor do Produto -->
 <h3>Tabela de Escopo de Valor do Produto</h3>
