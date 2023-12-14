@@ -605,3 +605,6 @@ Sequências Típicas de Eventos:
     <li><strong>Navegador Web:</strong> Acesso ao sistema por meio de um navegador web em dispositivos conectados à internet. Custo estimado: R$ 6.000,00.</li>
 </ul>
 
+<!-- Valor Total do Custo de Desenvolvimento -->
+<h2>Valor Total do Custo de Desenvolvimento: R$ 155.000,00</h2>
+
