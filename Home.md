@@ -583,62 +583,62 @@ Sequências Típicas de Eventos:
 </table>
 
 <!-- Considerações sobre as Tecnologias -->
-<h3>Considerações sobre as Tecnologias</h3>
+<h3>Tecnologias</h3>
 <table border="1">
     <tr>
         <th>Tecnologia</th>
         <th>Descrição</th>
-        <th>Custo Estimado (em Reais)</th>
+        <th>Custo (R$)</th>
     </tr>
     <tr>
         <td><strong>Sistema Operacional</strong></td>
-        <td>Recomenda-se a utilização de sistemas operacionais estáveis e seguros, como Windows Server ou Linux.</td>
-        <td>R$ 5.000,00</td>
+        <td>Windows Server ou Linux.</td>
+        <td>5.000,00</td>
     </tr>
     <tr>
         <td><strong>Versão de Ferramentas de Software</strong></td>
-        <td>Utilizar ferramentas atualizadas para desenvolvimento, gerenciamento de banco de dados e comunicação entre subsistemas.</td>
-        <td>R$ 8.000,00</td>
+        <td>Ferramentas atualizadas para desenvolvimento e comunicação.</td>
+        <td>8.000,00</td>
     </tr>
     <tr>
         <td><strong>Licenças de Bibliotecas</strong></td>
-        <td>Todas as bibliotecas devem operar sob licenças compatíveis para garantir conformidade legal.</td>
-        <td>R$ 3.000,00</td>
+        <td>Bibliotecas compatíveis legalmente.</td>
+        <td>3.000,00</td>
     </tr>
     <tr>
         <td><strong>Licenças de Subsistemas</strong></td>
-        <td>Avaliar as licenças dos aplicativos de agendamento e acompanhamento para evitar problemas legais.</td>
-        <td>R$ 7.000,00</td>
+        <td>Avaliação para evitar problemas legais.</td>
+        <td>7.000,00</td>
     </tr>
     <tr>
         <td><strong>Integração de Módulos</strong></td>
-        <td>Garantir compatibilidade entre as versões de software e bibliotecas para uma integração eficiente.</td>
-        <td>R$ 6.000,00</td>
+        <td>Compatibilidade para integração eficiente.</td>
+        <td>6.000,00</td>
     </tr>
     <tr>
         <td><strong>Segurança de Dados</strong></td>
-        <td>Implementar práticas robustas de criptografia, controle de acesso e auditoria para proteger informações sensíveis dos membros.</td>
-        <td>R$ 10.000,00</td>
+        <td>Práticas robustas de criptografia e controle de acesso.</td>
+        <td>10.000,00</td>
     </tr>
     <tr>
         <td><strong>Backup e Recuperação</strong></td>
-        <td>Estabelecer um sistema eficiente para garantir a disponibilidade contínua dos dados, incluindo informações nutricionais e registros psicológicos.</td>
-        <td>R$ 4.000,00</td>
+        <td>Sistema eficiente para garantir a disponibilidade dos dados.</td>
+        <td>4.000,00</td>
     </tr>
     <tr>
         <td><strong>Atualizações Contínuas</strong></td>
-        <td>Projetar o sistema para permitir atualizações contínuas com base no feedback dos usuários e mudanças nas práticas de saúde e fitness.</td>
-        <td>R$ 9.000,00</td>
+        <td>Projetar para atualizações baseadas no feedback dos usuários.</td>
+        <td>9.000,00</td>
     </tr>
     <tr>
         <td><strong>Treinamento e Suporte</strong></td>
-        <td>Fornecer treinamento adequado e suporte eficaz para usuários, incluindo treinadores, nutricionistas e profissionais de saúde mental.</td>
-        <td>R$ 6.000,00</td>
+        <td>Treinamento e suporte eficazes para usuários.</td>
+        <td>6.000,00</td>
     </tr>
     <tr>
         <td><strong>Monitoramento e Avaliação</strong></td>
-        <td>Implementar um sistema de monitoramento contínuo para avaliar o desempenho do sistema e garantir uma experiência otimizada para os membros.</td>
-        <td>R$ 8.000,00</td>
+        <td>Sistema de monitoramento contínuo para garantir desempenho otimizado.</td>
+        <td>8.000,00</td>
     </tr>
 </table>
 
@@ -648,24 +648,26 @@ Sequências Típicas de Eventos:
     <tr>
         <th>Modo</th>
         <th>Descrição</th>
-        <th>Custo Estimado (em Reais)</th>
+        <th>Custo (R$)</th>
     </tr>
     <tr>
         <td><strong>Interface Gráfica de Usuário (GUI)</strong></td>
-        <td>O sistema é acessado por meio de uma interface gráfica interativa, como botões, menus e janelas.</td>
-        <td>R$ 5.000,00</td>
+        <td>Acesso por interface gráfica interativa.</td>
+        <td>5.000,00</td>
     </tr>
     <tr>
         <td><strong>Aplicativos Móveis</strong></td>
-        <td>Os usuários acessam o sistema por meio de um aplicativo móvel instalado em dispositivos móveis.</td>
-        <td>R$ 7.000,00</td>
+        <td>Acesso por aplicativo móvel.</td>
+        <td>7.000,00</td>
     </tr>
     <tr>
         <td><strong>Navegador Web</strong></td>
-        <td>Acesso ao sistema por meio de um navegador web em dispositivos conectados à internet.</td>
-        <td>R$ 6.000,00</td>
+        <td>Acesso por navegador web.</td>
+        <td>6.000,00</td>
     </tr>
 </table>
+
+
 
 <!-- Valor Total do Custo de Desenvolvimento -->
 <h2>Valor Total do Custo de Desenvolvimento: R$ 155.000,00</h2>
