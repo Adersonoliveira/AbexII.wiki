@@ -92,20 +92,41 @@ Número de ordem	Requisito	Detalhes
  
 No geral, o sistema deve fazer:
 
-*  R1.0 Obter o valor faturado no dia.
-*  R1.1 Melhorar a eficiência e a precisão do atendimento ao cliente e reduzir erros e agilizar o tempo de espera dos clientes.
-*  R1.2 Consultar o cardápio de lanches disponíveis, facilitar a escolha dos clientes e agilizar o processo de solicitação.
-*  R1.3 Realizar o pedido e efetuar o pagamento de maneira rápida e conveniente.
-*  R1.4 Otimizar a comunicação entre os atendentes, caixa, cozinheiro e cliente, garantindo que todas as etapas do processo sejam realizadas de forma eficiente e coordenada.
-*  R1.5 Integrar com a cozinha permitindo que o pedido seja enviado e preparado de maneira ágil, garantindo uma entrega rápida e eficiente ao cliente.
-*  R1.6 Permitir que o cliente acompanhe o status do pedido, desde o momento da solicitação até a entrega do lanche.
-*  R1.7 Obter informações de compra de materia prima para os lanches.
-*  R1.8 Proporcionar experiência de compra agradável e eficiente para os clientes.
-*  R1.9 Facilitar o gerenciamento interno do estabelecimento.
-*  R1.10 Controlar o consumo de matéria prima;
-*  R1.11 Conhecer o número de clientes atendidos;
-*  R1.12 Conhecer quantos e quais lanches e bebidas foram entregues.
+**Descritivo:**
 
+- **R1.0 Iniciar Jornada na Academia:**
+  - Membro é recebido por um treinador pessoal.
+
+- **R1.1 Avaliação Inicial:**
+  - Se (R1.2 Desenvolver Ficha de Treino Personalizada?) então R1.3 Desenvolver Ficha de Treino Personalizada;
+  - Senão R1.4 Avaliação Inicial;
+  - R1.5 Ficha de Treino Personalizada é desenvolvida, adaptada às metas, condições físicas e preferências do Membro.
+
+- **R1.6 Treino Dinâmico:**
+  - Treinos dinâmicos, desafiadores e motivadores são conduzidos.
+
+- **R1.7 Agendar Consulta Nutricional; Discussão de Hábitos Alimentares; Estabelecer Plano Alimentar Personalizado; Integração Treino e Nutrição:**
+  - R1.8 Consultas regulares com nutricionista especializado, discussão de hábitos alimentares, estabelecimento de plano alimentar personalizado, integração entre treino e nutrição.
+
+- **R1.9 Agendar Acompanhamento Psicológico; Fornecer Suporte Emocional; Manter Mentalidade Positiva:**
+  - R1.10 Oportunidade de agendamento para sessões de acompanhamento psicológico, fornecimento de suporte emocional, estratégias de gerenciamento de estresse e manutenção de mentalidade positiva.
+
+- **R1.11 Oferecer Treinos Flexíveis; Flexibilidade na Escolha de Horários:**
+  - R1.12 Variedade de horários para acomodar diversas rotinas pessoais, desde treinos matinais até sessões noturnas.
+
+**Exceções:**
+
+- **R1.13 Membro desiste do treino ou consulta nutricional:**
+   - Membro decide não prosseguir com o treino personalizado ou consulta nutricional.
+
+- **R1.14 Membro não consegue agendar consulta nutricional ou discussão de hábitos alimentares:**
+   - Membro não consegue agendar consulta nutricional ou discussão de hábitos alimentares.
+
+- **R1.15 Membro não recebe treinos flexíveis ou variedade de modalidades conforme sua rotina pessoal:**
+   - Membro não recebe treinos flexíveis ou variedade de modalidades conforme sua rotina pessoal.
+
+- **R1.16 Membro não recebe treinos flexíveis ou variedade de modalidades conforme sua rotina pessoal:**
+    - Membro não recebe treinos flexíveis ou variedade de modalidades conforme sua rotina pessoal.
 
 ## 1.7	Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
 ```diff
@@ -330,7 +351,7 @@ Atores: Membro
 Propósito: Receber treinamento personalizado para maximizar o potencial individual.
 Descrição: O Membro inicia sua jornada na academia, sendo recebido por um treinador pessoal. Após uma avaliação inicial, é desenvolvida uma ficha de treino personalizada, adaptada às metas específicas de fitness, condições físicas e preferências individuais. Os treinos são dinâmicos, desafiadores e motivadores.
 Tipo: Primário, essencial.
-Referência (funções básicas): R1.1, R1.2, R1.3, R1.6, R1.8, R1.10, R1.11, R1.12
+Referência (funções básicas): R1.1, R1.2, R1.3, R1.6, R1.8, R1.10, R1.11, R1.12, R1.13, R1.14, R1.15, R1.16!
 
 Sequências Típicas de Eventos:
  Membro chega à academia.
